@@ -1,0 +1,325 @@
+fileFormatVersion: 2
+guid: 6ff7df1cfebcdc84b9fe7662e47e8e93
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Brownstone_Facade_Flr_2_baseColor
+    second: {fileID: 2800000, guid: f5cdcd60163dc0f40a5983b1d734d508, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Brownstone_Facade_Flr_2_metallicRoughness_metal_scale0
+    second: {fileID: 2800000, guid: 6be7923eb28324a49b551c69b5a5df1d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Brownstone_Facade_Flr_2_metallicRoughness_rough
+    second: {fileID: 2800000, guid: 8b51b28708fd17a44b631126be847cdf, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Brownstone_Firstfloor_1_baseColor
+    second: {fileID: 2800000, guid: 795d7141ef7b29c4986b1c9f0990f6d2, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Brownstone_Firstfloor_1_metallicRoughness_metal_scale0
+    second: {fileID: 2800000, guid: 1b490cf2e8f79304797dec86607d04a8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Brownstone_Firstfloor_1_metallicRoughness_rough
+    second: {fileID: 2800000, guid: fc2187824843d554dbf6475732b312ef, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Concrete_FLR_1_baseColor
+    second: {fileID: 2800000, guid: de35e932f87b2524aab0ed210049b6a3, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_1_baseColor
+    second: {fileID: 2800000, guid: 16f5443e6e1b14e4cbeb9738f2f74feb, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_1_metallicRoughness_metal_scale0
+    second: {fileID: 2800000, guid: 2fb773818f1d4f74f9d97c89c1076856, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_1_metallicRoughness_rough
+    second: {fileID: 2800000, guid: 3478f16cdd46211489063f332a349c15, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_2_baseColor
+    second: {fileID: 2800000, guid: b0a33a949b3686e4288ac401d5b1d42b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_2_metallicRoughness_metal_scale0
+    second: {fileID: 2800000, guid: 00e34c4d78acfb34581e9ffcdbc1405d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_2_metallicRoughness_rough
+    second: {fileID: 2800000, guid: ca3fd64aaa8f7e34593c6a92fbd47136, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_3_baseColor
+    second: {fileID: 2800000, guid: 0e448de06f0d4a740b81047ece7cb4a6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_3_metallicRoughness_metal_scale0
+    second: {fileID: 2800000, guid: b61b99202ba9f8e4c83ba3c352eddc57, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_3_metallicRoughness_rough
+    second: {fileID: 2800000, guid: 4152542d6bd00d141ba0f5006f4094db, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_4_baseColor
+    second: {fileID: 2800000, guid: 45ebb680b8ddcfc4484c46d43a94cb1f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_4_metallicRoughness_metal_scale0
+    second: {fileID: 2800000, guid: b778fed1e817c184b862683dec75378e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_4_metallicRoughness_rough
+    second: {fileID: 2800000, guid: af5be30f2f1b2814a898eba8a4bab9df, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_6_baseColor
+    second: {fileID: 2800000, guid: 520c22161d9f9834381d0ff560ea333f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_6_metallicRoughness_metal_scale0
+    second: {fileID: 2800000, guid: 3796f94486f267748b5544249e33f198, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_6_metallicRoughness_rough
+    second: {fileID: 2800000, guid: e0f34dfe8def9924a80bda4b7c7e3a80, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_7_baseColor
+    second: {fileID: 2800000, guid: b488002247f38504e9441c8f270f6c20, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_7_metallicRoughness_metal_scale0
+    second: {fileID: 2800000, guid: fd7115853c412e249b5582f0b64db62c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_7_metallicRoughness_rough
+    second: {fileID: 2800000, guid: 24658c3abd14f664692bc8050d6cfb09, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_8_baseColor
+    second: {fileID: 2800000, guid: 455c1ba4ca031fa42abce283754fc886, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_8_metallicRoughness_metal_scale0
+    second: {fileID: 2800000, guid: 1df511e88f62a514f8bbb75874accc9b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Facade_FLR_8_metallicRoughness_rough
+    second: {fileID: 2800000, guid: cd8d8648253c2484487a7c504bca2444, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Firstfloor_FLR_2_baseColor
+    second: {fileID: 2800000, guid: 51c3e738d6721a4469007ffb061d8809, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Firstfloor_FLR_2_metallicRoughness_metal_scale0
+    second: {fileID: 2800000, guid: e227e44f0af091940bb61632dd2c55ab, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Firstfloor_FLR_2_metallicRoughness_rough
+    second: {fileID: 2800000, guid: bb884677885fde442b238840fd8e5c53, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Firstfloortrim_FLR_1_baseColor
+    second: {fileID: 2800000, guid: 571da4c2c3338b042bf76035a49ebc32, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Firstfloortrim_FLR_1_metallicRoughness_metal_scale0
+    second: {fileID: 2800000, guid: 3e6ef9a05c59dbb4bbd1e41edc5b60ac, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Firstfloortrim_FLR_1_metallicRoughness_rough
+    second: {fileID: 2800000, guid: 5477fb39814401f4c8a3f3950ac9c325, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_International_Side_1_baseColor
+    second: {fileID: 2800000, guid: cb308aa7df3ac63489f61a4c3319c1ea, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_International_Side_1_metallicRoughness_metal_scale0
+    second: {fileID: 2800000, guid: 0c0efba3f9ff1a74381436dcaf281370, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_International_Side_1_metallicRoughness_rough
+    second: {fileID: 2800000, guid: c0a8d2cc04410304db714914e813e627, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Maskedstuff_1_baseColor
+    second: {fileID: 2800000, guid: 56fb568355cadaf489d852f711d7c468, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Maskedstuff_1_metallicRoughness_metal_scale0
+    second: {fileID: 2800000, guid: a060c09f764442047882f06b99173976, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Maskedstuff_1_metallicRoughness_rough
+    second: {fileID: 2800000, guid: f3c155171caa2d944aecfbad7e4af10a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Modern_Firstfloor_FLR_1_baseColor
+    second: {fileID: 2800000, guid: a2151221a5ebb1b46a09f9a3895dd01d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Modern_Firstfloor_FLR_1_metallicRoughness_metal_scale0
+    second: {fileID: 2800000, guid: d906de3fa1eaa68409a024e8dae18b05, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Downtown_Modern_Firstfloor_FLR_1_metallicRoughness_rough
+    second: {fileID: 2800000, guid: 6df199a7527ec3840a232254b0b96c45, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

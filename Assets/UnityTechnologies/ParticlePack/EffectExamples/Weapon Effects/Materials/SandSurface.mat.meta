@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: edde2992dcd413a41a1d8f443212d162
+timeCreated: 1474987722
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 127325
+  packageName: Particle Pack
+  packageVersion: 3.1
+  assetPath: Assets/UnityTechnologies/ParticlePack/EffectExamples/Weapon Effects/Materials/SandSurface.mat
+  uploadId: 691001

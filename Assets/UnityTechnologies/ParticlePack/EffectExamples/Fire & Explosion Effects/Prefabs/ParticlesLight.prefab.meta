@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 6abc794f347210342b55cadb6cd939a9
+timeCreated: 1472572134
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 127325
+  packageName: Particle Pack
+  packageVersion: 3.1
+  assetPath: Assets/UnityTechnologies/ParticlePack/EffectExamples/Fire & Explosion
+    Effects/Prefabs/ParticlesLight.prefab
+  uploadId: 691001

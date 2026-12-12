@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4ce31eda8e976854fba3f7f05d45769b
+timeCreated: 1474989036
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 127325
+  packageName: Particle Pack
+  packageVersion: 3.1
+  assetPath: Assets/UnityTechnologies/ParticlePack/EffectExamples/Weapon Effects/Materials/MetalSurface.mat
+  uploadId: 691001

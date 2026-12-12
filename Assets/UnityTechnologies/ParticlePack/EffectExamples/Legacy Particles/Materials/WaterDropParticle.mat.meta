@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5a24773375fdb3d4786ae13c3e36efa4
+timeCreated: 1472652419
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 127325
+  packageName: Particle Pack
+  packageVersion: 3.1
+  assetPath: Assets/UnityTechnologies/ParticlePack/EffectExamples/Legacy Particles/Materials/WaterDropParticle.mat
+  uploadId: 691001

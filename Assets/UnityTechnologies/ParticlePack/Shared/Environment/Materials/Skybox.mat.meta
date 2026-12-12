@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ef1826621b860cb44a3fdcfd71ea1070
+timeCreated: 1472832253
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 127325
+  packageName: Particle Pack
+  packageVersion: 3.1
+  assetPath: Assets/UnityTechnologies/ParticlePack/Shared/Environment/Materials/Skybox.mat
+  uploadId: 691001
